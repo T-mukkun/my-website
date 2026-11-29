@@ -319,7 +319,7 @@ button:focus-visible{outline:3px solid #97671d;outline-offset:3px}
       audio.setAttribute('aria-label',(w.music.title||'作品の曲')+'を再生');
       mbox.appendChild(audio);
       if(w.music.lyrics)mbox.appendChild(el('p','music-lyrics',w.music.lyrics));
-      mbox.appendChild(el('small','music-credit','曲と歌詞はAIで作成しました。'));
+      mbox.appendChild(el('small','music-credit','曲と歌詞の作成にはAIを活用しました。'));
       addToggle('♪ 曲を聴く',mbox,function(){audio.pause();});
     }
     if(panels.length){art.appendChild(actions);panels.forEach(function(p){art.appendChild(p);});}
