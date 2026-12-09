@@ -190,6 +190,13 @@
   @media (pointer:coarse) and (max-width:640px) and (orientation:portrait){#intro{padding-bottom:124px}}
   @media (pointer:fine) and (max-width:640px){#intro{padding-bottom:72px}}
   @media (pointer:fine) and (orientation:landscape) and (max-height:520px){#intro{padding-bottom:72px}}
+
+/* 説明パネルの循環図：端末の幅に合わせ、画像全体を表示する */
+.about-cycle{margin:18px 0 4px}
+.about-cycle a{display:block;border-radius:10px;overflow:hidden}
+.about-cycle a:focus-visible{outline:3px solid #97671d;outline-offset:3px}
+.about-cycle img{display:block;width:100%;max-width:100%;height:auto}
+.about-cycle figcaption{text-align:center;font-size:12px;line-height:1.6;color:#63736b;margin-top:6px}
 </style>
 </head>
 <body>
@@ -219,6 +226,12 @@
     <h2><small>ABOUT</small>このギャラリーについて</h2>
     <p>精神科看護の仕事のなかには、患者さんとの小さなやりとり、仲間と支え合った場面、昨日より少し落ち着いて関われた自分など、見過ごされがちなやりがいがたくさんあります。</p>
     <p>やりがいギャラリーは、そうした瞬間を作品にして展示し、訪れた人が「こんな出来事もやりがいにつながるのか」「自分にも似た経験があった」と気づくきっかけをつくる、小さなWeb上のギャラリーです。研究知見をもとにした、社会への発信の取り組みとして公開しています。</p>
+    <figure class="about-cycle">
+      <a href="gallery/yarigai-cycle.webp" target="_blank" rel="noopener" aria-label="やりがいを育む循環図を別タブで大きく開く">
+        <img src="gallery/yarigai-cycle.webp" width="1536" height="864" alt="やりがいが育まれていく循環。①看護におけるポジティブ経験、②AI対話で気づく、③AIと共同で作品作成、④やりがいギャラリーで、みんなでカフェを開き、味わう、⑤看護に活かす。" loading="lazy" decoding="async">
+      </a>
+      <figcaption>画像をタップすると大きく表示できます（別タブ）</figcaption>
+    </figure>
   </section>
   <section>
     <h2><small>HOW TO ENJOY</small>このギャラリーの楽しみ方</h2>
